@@ -1,0 +1,8 @@
+{
+  "name": "LawCoNow - Global Lawyer Finder",
+  "description": "A sophisticated AI-powered platform to connect users with legal experts globally. Featuring AI matching, advanced filtering, and dedicated dashboards for both clients and legal professionals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
